@@ -1,0 +1,1 @@
+This will document the functions used in theme development.
