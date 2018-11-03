@@ -1,0 +1,1 @@
+This will be the Guidelines of the theme development.
