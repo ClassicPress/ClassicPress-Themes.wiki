@@ -1,1 +1,0 @@
-This page will contain all the Acessibility requisites.
