@@ -53,6 +53,7 @@ Aqua:
 * H2: 1.5em Semi-bold #361946
 * H3: 1.2em Semi-bold #361946
 * P: 18px Regular #464646
+* A: #89288f
 * Light text is all #fffff
 
 ## Files
