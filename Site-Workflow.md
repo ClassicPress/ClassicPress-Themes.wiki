@@ -1,5 +1,5 @@
 # Sitemap
-![ClassicPress Sitemap](https://user-images.githubusercontent.com/14165147/48025607-eb1c6380-e111-11e8-97b8-74eb3888268b.png)
+![ClassicPress Sitemap](https://user-images.githubusercontent.com/14165147/48038717-d6ef5b00-e13f-11e8-8167-5370dc4cea42.png)
 
 ***
 
