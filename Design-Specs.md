@@ -49,9 +49,9 @@ Aqua:
 * #034a59 at 100%
 
 ### Font (DejaVu Sans)
-* H1: 40px Semi-bold #361946
-* H2: 30px Semi-bold #361946
-* H3: 24px Semi-bold #361946
+* H1: 2em Semi-bold #361946
+* H2: 1.5em Semi-bold #361946
+* H3: 1.2em Semi-bold #361946
 * P: 18px Regular #464646
 * Light text is all #fffff
 
