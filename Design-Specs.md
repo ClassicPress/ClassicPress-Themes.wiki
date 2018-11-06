@@ -32,7 +32,7 @@
 
 ### Buttons
 * Angle: -60˚
-* Button text is 21px Source Sans Pro Semi-bold
+* Button text is 21px DejaVu Sans Semi-bold
 * Dark text is #262626; Light is #ffffff
 
 Yellow: 
@@ -48,7 +48,7 @@ Aqua:
 * #07989e at 0%
 * #034a59 at 100%
 
-### Font
+### Font (DejaVu Sans)
 * H1: 40px Semi-bold #361946
 * H2: 30px Semi-bold #361946
 * H3: 24px Semi-bold #361946
