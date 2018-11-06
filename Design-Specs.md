@@ -31,7 +31,7 @@
 * #4b2063 at 100%
 
 ### Buttons
-* Angle: -60˚
+* Angle: 60˚
 * Button text is 21px DejaVu Sans Semi-bold
 * Dark text is #262626; Light is #ffffff
 
