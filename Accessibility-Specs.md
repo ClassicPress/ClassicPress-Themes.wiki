@@ -32,9 +32,9 @@
 * Tabbing to a top-level menu item with a sub-menu will cause that sub-menu to open automatically, so that hitting tab again will move the cursor into the sub-menu
 * Tabbing to the next top-level menu item will cause the previous sub-menu to close
 
-## Visibility
+## Focus
 * When text is in focus, browsers indicate this automatically by using a dotted outline. This should not be removed by any code
-* If it is necessary to add an outline to specific elements, the CSS is:
+* If it is necessary to add an outline to specific elements,(such as the log), the CSS is:
     - outline: 1px dotted #fff;
 * When other items are in focus, a dotted outline might not not be visible. In such cases, another means must be used to highlight focus
 * On menu items, focus is indicated by a change in both font and background colors:
