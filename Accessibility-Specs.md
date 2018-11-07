@@ -27,7 +27,7 @@
 
 ## Menus
 * No nested menus on mobile
-* All sub-menu items are included in the list of menu items under their respective top-level menu item
+* All sub-menu items on mobile are included in the list of menu items under their respective top-level menu item
 * On desktop, top-level menu items with sub-menus are indicated by a down arrow
 * Tabbing to a top-level menu item with a sub-menu will cause that sub-menu to open automatically, so that hitting tab again will move the cursor into the sub-menu
 * Tabbing to the next top-level menu item will cause the previous sub-menu to close
