@@ -34,7 +34,7 @@
 
 ## Focus
 * When text is in focus, browsers indicate this automatically by using a dotted outline. This should not be removed by any code
-* If it is necessary to add an outline to specific elements,(such as the log), the CSS is:
+* If it is necessary to add an outline to specific elements (such as the logo), the CSS is:
     - outline: 1px dotted #fff;
 * When other items are in focus, a dotted outline might not not be visible. In such cases, another means must be used to highlight focus
 * On menu items, focus is indicated by a change in both font and background colors:
