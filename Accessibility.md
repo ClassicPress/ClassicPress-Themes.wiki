@@ -1,1 +1,0 @@
-This will be the details regarding Accessibility of the theme. Later to be moved to the docs site.
