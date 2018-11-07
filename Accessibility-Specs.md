@@ -1,8 +1,8 @@
 ## Headings
 * Headings exist to convey semantic meaning, and should not be used merely to provide visual styling
-* h1 = Header
-* h2 = Sub-header
-* h3 = Sub-sub-header
+* h1 = Heading
+* h2 = Sub-heading
+* h3 = Sub-sub-heading
 
 ### Acceptable Heading Progressions
 * h1 -> h2
