@@ -35,10 +35,10 @@
 ## Visibility
 * When text is in focus, browsers indicate this automatically by using a dotted outline. This should not be removed by any code
 * If it is necessary to add an outline to specific elements, the CSS is:
-    outline: 1px dotted #fff;
+    - outline: 1px dotted #fff;
 * When other items are in focus, a dotted outline might not not be visible. In such cases, another means must be used to highlight focus
 * On menu items, focus is indicated by a change in both font and background colors:
-    color: rgb(4, 4, 2);
-	background: #fff;
+    - color: rgb(4, 4, 2);
+    - background: #fff;
 * On other items (such as those styled to look like buttons), use the following CSS:
-    box-shadow: 0px 0px 6px 4px #fff;
+    - box-shadow: 0px 0px 6px 4px #fff;
