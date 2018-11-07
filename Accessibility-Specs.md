@@ -19,7 +19,7 @@
 ## Links and Buttons
 * Like headings, these convey semantic meaning, and the appropriate element should be chosen so as to convey the right meaning
 * Appearance can be modified to fit the style guide by using CSS
-* For example, the call to "Get Started" at the top of each page in the theme is styled to look like a button, but it is actually a hyperlink. So the correct tag to use here is <a> and not <button> or <input>
+* For example, the call to "Get Started" at the top of each page in the theme is styled to look like a button, but it is actually a hyperlink. So the correct tag to use here is `<a>` and not `<button>` or `<input>`
 * Where buttons are used, please add a type attribute to indicate what the button does
 * Use type="button" when the button is being used to make something happen on the page (e.g. to display more content)
 * Use type="submit" when the button is being used to submit a form
